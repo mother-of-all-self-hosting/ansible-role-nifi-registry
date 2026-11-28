@@ -65,6 +65,7 @@
               {{ nifi_registry_container_network }}
           register: nifi_registry_network_deletion_result
           changed_when: nifi_registry_container_network in nifi_registry_network_deletion_result.stdout
+          failed_when: nifi_registry_network_deletion_result.rc != 0 and 'not found' not in nifi_registry_network_deletion_result.stderr
 
 - name: Check existence of Apache NiFi Registry local data path
   ansible.builtin.stat:
