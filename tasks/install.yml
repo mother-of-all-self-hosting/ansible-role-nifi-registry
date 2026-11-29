@@ -193,5 +193,7 @@
         or nifi_registry_scripts_result.changed | default(false)
         or nifi_registry_container_image_pull_result_ansible_module.changed | default(false)
         or nifi_registry_container_image_pull_result_command.changed | default(false)
+        or nifi_registry_network_creation_result_ansible_module.changed | default(false)
+        or nifi_registry_network_creation_result_command.changed | default(false)
         or nifi_registry_systemd_service_result.changed | default(false)
       }}
