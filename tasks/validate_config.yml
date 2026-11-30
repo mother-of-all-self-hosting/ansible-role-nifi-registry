@@ -17,6 +17,13 @@
     - nifi_registry_gid
     - nifi_registry_path_prefix
 
+- name: Fail if Apache NiFi Registry architecture is not supported
+  ansible.builtin.fail:
+    msg: >-
+      Your configuration specifies a CPU architecture (`{{ nifi_registry_architecture }}`) which is not currently supported.
+      This Apache NiFi Registry role also does not support self-building yet, so it's not possible to make use of it.
+  when: "nifi_registry_architecture not in ['amd64', 'arm64']"
+
 - name: Run if Traefik is enabled
   when: nifi_registry_container_labels_traefik_enabled | bool
   block:
