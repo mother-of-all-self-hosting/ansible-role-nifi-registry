@@ -21,6 +21,9 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Setting up Apache NiFi Registry
 
+> [!WARNING]
+> Apache has [deprecated the standalone NiFi Registry](https://nifi.apache.org/projects/registry/#deprecation-notice) and plans to remove it in NiFi 3.0. For new installations, use [NiFi's Git-based Flow Registry Clients](https://github.com/mother-of-all-self-hosting/ansible-role-nifi/blob/main/docs/configuring-nifi.md#versioning-flows-in-git). For existing deployments, [migrate your flows](https://github.com/mother-of-all-self-hosting/ansible-role-nifi/blob/main/docs/configuring-nifi.md#migrating-to-a-git-based-flow-registry-client) while you are still on NiFi 2.x.
+
 This is an [Ansible](https://www.ansible.com/) role which installs [Apache NiFi Registry](https://nifi.apache.org/projects/registry/) to run as a [Docker](https://www.docker.com/) container wrapped in a systemd service.
 
 Apache NiFi Registry is a complementary application for [Apache NiFi](https://nifi.apache.org/) that provides a central location for storing and managing versioned flows (and extension bundles) shared across one or more NiFi instances.
