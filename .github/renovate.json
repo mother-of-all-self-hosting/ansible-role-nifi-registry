@@ -5,7 +5,7 @@
     "A patch release that does change a shipped configuration file therefore fails CI instead of merging. Minor and major bumps stay human-reviewed pull requests."
   ],
   "extends": [
-    "github>mother-of-all-self-hosting/renovate-config#v1.1.0",
+    "github>mother-of-all-self-hosting/renovate-config#v1.3.0",
     "github>mother-of-all-self-hosting/renovate-config//patch-automerge#v1.1.0"
   ]
 }
